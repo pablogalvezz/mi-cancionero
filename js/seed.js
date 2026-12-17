@@ -1,0 +1,21 @@
+// Cuaderno inicial "Pepperonis" (solo títulos; la letra llega desde tus archivos).
+export const PEPPERONIS = [
+  ['Coffee & TV', 'Blur'],
+  ['Here Comes Your Man', 'Pixies'],
+  ['There Is a Light That Never Goes Out', 'The Smiths'],
+  ['Sing', 'Travis'],
+  ["Friday I'm in Love", 'The Cure'],
+  ['Interstate Love Song', 'Stone Temple Pilots'],
+  ["Don't Look Back in Anger", 'Oasis'],
+  ['Alright', 'Supergrass'],
+  ['Should I Stay or Should I Go', 'The Clash'],
+  ['Just', 'Radiohead'],
+  ['High and Dry', 'Radiohead'],
+  ['Karma Police', 'Radiohead'],
+  ['Under the Bridge', 'Red Hot Chili Peppers'],
+  ['Puente', 'Gustavo Cerati'],
+  ['Bitter Sweet Symphony', 'The Verve'],
+  ['Black Hole Sun', 'Soundgarden'],
+  ['Blister in the Sun', 'Violent Femmes'],
+  ['Losing My Religion', 'R.E.M.'],
+];
