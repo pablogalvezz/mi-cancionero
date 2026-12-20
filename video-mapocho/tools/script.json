@@ -1,0 +1,43 @@
+[
+ {"id":"s1","sentences":[
+  [["El río Mapocho enfrenta una emergencia de contaminación"],["vinculada a descargas de la mina Los Bronces, de Anglo American."]],
+  [["La situación ha provocado medidas para proteger el abastecimiento de agua,"],["preocupación por el riego y una paralización temporal de la faena."]],
+  [["Para entenderla, hay que partir en la cordillera."]]]},
+ {"id":"s2","sentences":[
+  [["La contingencia comenzó el veinticinco de noviembre.","La contingencia comenzó el 25 de noviembre."]],
+  [["La empresa informó que una falla eléctrica, durante el deshielo,"],["había provocado el rebalse de piscinas con soluciones del proceso minero."]],
+  [["Estas alcanzaron el estero San Francisco, que alimenta al Mapocho."]],
+  [["Después se registraron nuevas descargas."]],
+  [["Por eso, el problema se extendió más allá de las instalaciones de la mina."]]]},
+ {"id":"s3","sentences":[
+  [["Las mediciones muestran por qué existe preocupación."]],
+  [["En una muestra del cuatro de diciembre, en El Arrayán,","En una muestra del 4 de diciembre, en El Arrayán,"],["el manganeso alcanzó casi noventa y cuatro veces","el manganeso alcanzó casi 94 veces"],["el límite establecido para aguas de riego."]],
+  [["En Quinta Normal también se detectó una superación importante."]],
+  [["Son resultados de lugares y fechas específicos:"],["no una medición uniforme de todo el río, ni del agua que sale de las llaves."]]]},
+ {"id":"s4","sentences":[
+  [["Para proteger el suministro, se suspendieron captaciones del Mapocho"],["y se utilizaron fuentes alternativas."]],
+  [["La autoridad sanitaria de servicios informó"],["que el agua afectada no había ingresado a la red de distribución."]],
+  [["Tras la nueva descarga del diecinueve de diciembre,","Tras la nueva descarga del 19 de diciembre,"],["la sanitaria reiteró que el abastecimiento se mantenía seguro."]],
+  [["Eso no elimina la contaminación del río:"],["explica las medidas tomadas para proteger el agua entregada a los hogares."]]]},
+ {"id":"s5","sentences":[
+  [["El riego es otro frente de preocupación."]],
+  [["El agua analizada el cuatro de diciembre no cumplía","El agua analizada el 4 de diciembre no cumplía"],["los requisitos evaluados para ese uso."]],
+  [["El diecinueve de diciembre se anunció una alerta sanitaria","El 19 de diciembre se anunció una alerta sanitaria"],["para reforzar la vigilancia y el muestreo de agua, suelos y alimentos."]],
+  [["Salud aclaró que esta medida no significaba"],["que el agua potable o los alimentos presentaran un riesgo elevado demostrado."]],
+  [["También se informó una emergencia agrícola"],["para apoyar a productores que pudieran verse afectados."]]]},
+ {"id":"s6","sentences":[
+  [["El diecisiete de diciembre, la Superintendencia del Medio Ambiente","El 17 de diciembre, la Superintendencia del Medio Ambiente"],["formuló tres cargos contra Anglo American:"],["por incumplimientos de prevención y mitigación,"],["por informar una contingencia fuera de plazo y de forma incompleta,"],["y por no activar una transmisión de datos de monitoreo comprometida."]],
+  [["Uno fue calificado como gravísimo."]],
+  [["El procedimiento debe determinar la sanción que corresponda o la absolución."]],
+  [["Además, se abrió una investigación penal."]]]},
+ {"id":"s7","sentences":[
+  [["El diecinueve de diciembre se reportó otra descarga de solución ácida.","El 19 de diciembre se reportó otra descarga de solución ácida."]],
+  [["Con autorización del Tribunal Ambiental, se ordenó paralizar"],["las actividades de extracción y producción de cobre por diez días corridos.","las actividades de extracción y producción de cobre por 10 días corridos."]],
+  [["Las labores para controlar la emergencia, monitorear"],["y mantener la seguridad deben continuar."]],
+  [["Anglo American ofreció disculpas y reconoció ese día"],["que aún no había conseguido contener la descarga y estabilizar el sistema."]]]},
+ {"id":"s8","sentences":[
+  [["Sernageomin exigió medidas correctivas,"],["varias con plazo hasta el veintidós de diciembre,","varias con plazo hasta el 22 de diciembre,"],["y mantuvo fiscalizadores en terreno."]],
+  [["Ahora es fundamental verificar que las descargas se detengan,"],["conocer el alcance de los impactos y determinar responsabilidades."]],
+  [["La duración de una paralización no establece"],["cuánto tardará la recuperación del río."]],
+  [["La información debe actualizarse a medida que existan nuevos resultados."]]]}
+]

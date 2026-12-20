@@ -1,0 +1,352 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "id": "s1",
+   "startFrame": 0,
+   "durationInFrames": 731,
+   "cues": [
+    {
+     "text": "El río Mapocho enfrenta una emergencia de contaminación",
+     "from": 60,
+     "to": 191
+    },
+    {
+     "text": "vinculada a descargas de la mina Los Bronces, de Anglo American.",
+     "from": 191,
+     "to": 316
+    },
+    {
+     "text": "La situación ha provocado medidas para proteger el abastecimiento de agua,",
+     "from": 332,
+     "to": 467
+    },
+    {
+     "text": "preocupación por el riego y una paralización temporal de la faena.",
+     "from": 467,
+     "to": 596
+    },
+    {
+     "text": "Para entenderla, hay que partir en la cordillera.",
+     "from": 612,
+     "to": 701
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "startFrame": 731,
+   "durationInFrames": 824,
+   "cues": [
+    {
+     "text": "La contingencia comenzó el 25 de noviembre.",
+     "from": 21,
+     "to": 113
+    },
+    {
+     "text": "La empresa informó que una falla eléctrica, durante el deshielo,",
+     "from": 134,
+     "to": 283
+    },
+    {
+     "text": "había provocado el rebalse de piscinas con soluciones del proceso minero.",
+     "from": 283,
+     "to": 414
+    },
+    {
+     "text": "Estas alcanzaron el estero San Francisco, que alimenta al Mapocho.",
+     "from": 431,
+     "to": 554
+    },
+    {
+     "text": "Después se registraron nuevas descargas.",
+     "from": 570,
+     "to": 641
+    },
+    {
+     "text": "Por eso, el problema se extendió más allá de las instalaciones de la mina.",
+     "from": 657,
+     "to": 794
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "startFrame": 1555,
+   "durationInFrames": 839,
+   "cues": [
+    {
+     "text": "Las mediciones muestran por qué existe preocupación.",
+     "from": 21,
+     "to": 115
+    },
+    {
+     "text": "En una muestra del 4 de diciembre, en El Arrayán,",
+     "from": 132,
+     "to": 233
+    },
+    {
+     "text": "el manganeso alcanzó casi 94 veces",
+     "from": 233,
+     "to": 319
+    },
+    {
+     "text": "el límite establecido para aguas de riego.",
+     "from": 319,
+     "to": 408
+    },
+    {
+     "text": "En Quinta Normal también se detectó una superación importante.",
+     "from": 425,
+     "to": 542
+    },
+    {
+     "text": "Son resultados de lugares y fechas específicos:",
+     "from": 558,
+     "to": 669
+    },
+    {
+     "text": "no una medición uniforme de todo el río, ni del agua que sale de las llaves.",
+     "from": 669,
+     "to": 808
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "startFrame": 2394,
+   "durationInFrames": 933,
+   "cues": [
+    {
+     "text": "Para proteger el suministro, se suspendieron captaciones del Mapocho",
+     "from": 21,
+     "to": 148
+    },
+    {
+     "text": "y se utilizaron fuentes alternativas.",
+     "from": 148,
+     "to": 207
+    },
+    {
+     "text": "La autoridad sanitaria de servicios informó",
+     "from": 224,
+     "to": 294
+    },
+    {
+     "text": "que el agua afectada no había ingresado a la red de distribución.",
+     "from": 294,
+     "to": 425
+    },
+    {
+     "text": "Tras la nueva descarga del 19 de diciembre,",
+     "from": 441,
+     "to": 533
+    },
+    {
+     "text": "la sanitaria reiteró que el abastecimiento se mantenía seguro.",
+     "from": 533,
+     "to": 657
+    },
+    {
+     "text": "Eso no elimina la contaminación del río:",
+     "from": 674,
+     "to": 753
+    },
+    {
+     "text": "explica las medidas tomadas para proteger el agua entregada a los hogares.",
+     "from": 753,
+     "to": 903
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "startFrame": 3327,
+   "durationInFrames": 1041,
+   "cues": [
+    {
+     "text": "El riego es otro frente de preocupación.",
+     "from": 21,
+     "to": 103
+    },
+    {
+     "text": "El agua analizada el 4 de diciembre no cumplía",
+     "from": 119,
+     "to": 211
+    },
+    {
+     "text": "los requisitos evaluados para ese uso.",
+     "from": 211,
+     "to": 279
+    },
+    {
+     "text": "El 19 de diciembre se anunció una alerta sanitaria",
+     "from": 296,
+     "to": 403
+    },
+    {
+     "text": "para reforzar la vigilancia y el muestreo de agua, suelos y alimentos.",
+     "from": 403,
+     "to": 546
+    },
+    {
+     "text": "Salud aclaró que esta medida no significaba",
+     "from": 563,
+     "to": 654
+    },
+    {
+     "text": "que el agua potable o los alimentos presentaran un riesgo elevado demostrado.",
+     "from": 654,
+     "to": 797
+    },
+    {
+     "text": "También se informó una emergencia agrícola",
+     "from": 813,
+     "to": 911
+    },
+    {
+     "text": "para apoyar a productores que pudieran verse afectados.",
+     "from": 911,
+     "to": 1010
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "startFrame": 4368,
+   "durationInFrames": 948,
+   "cues": [
+    {
+     "text": "El 17 de diciembre, la Superintendencia del Medio Ambiente",
+     "from": 21,
+     "to": 139
+    },
+    {
+     "text": "formuló tres cargos contra Anglo American:",
+     "from": 139,
+     "to": 233
+    },
+    {
+     "text": "por incumplimientos de prevención y mitigación,",
+     "from": 233,
+     "to": 316
+    },
+    {
+     "text": "por informar una contingencia fuera de plazo y de forma incompleta,",
+     "from": 316,
+     "to": 452
+    },
+    {
+     "text": "y por no activar una transmisión de datos de monitoreo comprometida.",
+     "from": 452,
+     "to": 574
+    },
+    {
+     "text": "Uno fue calificado como gravísimo.",
+     "from": 590,
+     "to": 659
+    },
+    {
+     "text": "El procedimiento debe determinar la sanción que corresponda o la absolución.",
+     "from": 676,
+     "to": 803
+    },
+    {
+     "text": "Además, se abrió una investigación penal.",
+     "from": 820,
+     "to": 917
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "startFrame": 5316,
+   "durationInFrames": 884,
+   "cues": [
+    {
+     "text": "El 19 de diciembre se reportó otra descarga de solución ácida.",
+     "from": 21,
+     "to": 146
+    },
+    {
+     "text": "Con autorización del Tribunal Ambiental, se ordenó paralizar",
+     "from": 163,
+     "to": 287
+    },
+    {
+     "text": "las actividades de extracción y producción de cobre por 10 días corridos.",
+     "from": 287,
+     "to": 411
+    },
+    {
+     "text": "Las labores para controlar la emergencia, monitorear",
+     "from": 428,
+     "to": 533
+    },
+    {
+     "text": "y mantener la seguridad deben continuar.",
+     "from": 533,
+     "to": 595
+    },
+    {
+     "text": "Anglo American ofreció disculpas y reconoció ese día",
+     "from": 611,
+     "to": 726
+    },
+    {
+     "text": "que aún no había conseguido contener la descarga y estabilizar el sistema.",
+     "from": 726,
+     "to": 854
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "startFrame": 6200,
+   "durationInFrames": 947,
+   "cues": [
+    {
+     "text": "Sernageomin exigió medidas correctivas,",
+     "from": 21,
+     "to": 104
+    },
+    {
+     "text": "varias con plazo hasta el 22 de diciembre,",
+     "from": 104,
+     "to": 197
+    },
+    {
+     "text": "y mantuvo fiscalizadores en terreno.",
+     "from": 197,
+     "to": 263
+    },
+    {
+     "text": "Ahora es fundamental verificar que las descargas se detengan,",
+     "from": 279,
+     "to": 388
+    },
+    {
+     "text": "conocer el alcance de los impactos y determinar responsabilidades.",
+     "from": 388,
+     "to": 512
+    },
+    {
+     "text": "La duración de una paralización no establece",
+     "from": 528,
+     "to": 604
+    },
+    {
+     "text": "cuánto tardará la recuperación del río.",
+     "from": 604,
+     "to": 679
+    },
+    {
+     "text": "La información debe actualizarse a medida que existan nuevos resultados.",
+     "from": 695,
+     "to": 827
+    }
+   ]
+  }
+ ],
+ "totalFrames": 7147
+}
